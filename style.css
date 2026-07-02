@@ -1,0 +1,33 @@
+.gag{
+    background-color: black;
+    height: 700px;
+    width: 250px;
+    margin: auto;
+    padding: 30px;
+    
+}
+.q{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: auto;
+    
+    
+}
+.s{
+    background-color: yellow;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 30px;
+}
+.y{
+    background-color: green;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: auto;
+    margin-top: 30px;
+}
